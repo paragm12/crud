@@ -1,0 +1,70 @@
+*{box-sizing:border-box}
+body{font:14px "Segoe UI",sans-serif;background:#f5f7fb;color:#18253c}
+nav,main{width:min(1140px,92%);margin:auto}
+header{background:#13233b;color:white}
+nav,nav strong,nav span,section,button,article,.filters,.filters label,.person,form>div,b,i{display:flex;align-items:center;gap:10px}
+nav{height:68px;font-weight:500}
+nav strong{font-size:23px;letter-spacing:-.7px}
+nav strong svg{color:#55e1c6}
+nav span{margin:0 auto 0 40px;height:100%;border-bottom:3px solid #55e1c6;padding:3px 8px 0}
+b,i{justify-content:center;background:#ccf5eb;color:#116b61;border-radius:50%;width:37px;height:37px;font-size:13px;flex-shrink:0}
+main{padding:36px 0}
+section{justify-content:space-between}
+h1,h2,p{margin:0}
+h1{font-size:32px;letter-spacing:-1px}
+p{margin-top:5px;color:#647287;line-height:1.5}
+button,input,select{font:inherit;color:inherit;border:none;background:transparent;min-width:0}
+button,select{cursor:pointer}
+button{padding:9px;border-radius:8px;justify-content:center;font-weight:600}
+button:hover{background:#edf1f7}
+.primary,.danger{background:#087e70;color:white;padding:12px 18px;white-space:nowrap}
+.primary:hover{background:#04665a}
+.danger,.danger:hover{background:#bd3044}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:26px 0}
+article,.panel,dialog{background:white;border:1px solid #e0e6ef;border-radius:14px;box-shadow:0 2px 4px #17284306}
+article{padding:20px 23px;gap:16px;color:#58667b;font-weight:500}
+article strong{display:block;font-size:27px;color:#16253c;margin-top:2px}
+i{border-radius:13px;width:48px;height:48px;background:#e9efff;color:#4267d4}
+article:nth-child(2) i,.active,.color3{background:#def7ee;color:#097658}
+article:last-child i,.leave,.color4{background:#fff2d9;color:#975608}
+.panel{overflow:hidden}
+.filters,footer,.panel section{padding:19px 23px}
+.filters label,form input,form select{border:1px solid #d8dfea;border-radius:8px;padding:0 12px;height:40px}
+.filters label:first-child{margin-right:auto;width:min(360px,40%)}
+.filters svg{color:#65758d;flex-shrink:0}
+.filters input,.filters select{width:100%;height:100%;outline:none;appearance:none}
+.filters label:focus-within{border-color:#087e70}
+.filters label:not(:first-child){position:relative;padding:0}
+.filters label:not(:first-child) svg{position:absolute;right:10px;pointer-events:none}
+.filters label:nth-child(2) svg:first-child{left:12px}
+.filters select{padding:0 34px 0 14px}
+.filters label:nth-child(2) select{padding-left:36px}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;color:#43516a}
+td,th,footer{border-top:1px solid #e8ecf2}
+td,th{padding:14px 23px}
+th,footer,small{color:#67758a;font-size:13px}
+th{background:#f8f9fc;font-weight:600}
+td:last-child,th:last-child{text-align:center;width:120px}
+td button{display:inline-flex;color:#62728a}
+td button:last-child:hover,[role=alert]{color:#c52e46;background:#fff1f3}
+.person{color:#18253c;font-weight:600;gap:12px}
+small{display:block;font-weight:400;margin-top:3px}
+.color0{background:#e3edff;color:#385eb4}
+.color1{background:#f1e7ff;color:#7944b1}
+.color2{background:#ffe6ed;color:#ac426e}
+td span{padding:5px 10px;border-radius:20px;font-weight:600;font-size:12px}
+td span:before{content:"";display:inline-block;background:currentColor;width:6px;height:6px;margin:0 6px 2px 0;border-radius:50%}
+dialog{width:min(440px,94%);padding:25px;color:inherit;overflow-wrap:anywhere}
+dialog::backdrop{background:#101d3466}
+form label{display:grid;gap:6px;margin-top:14px;font-weight:600}
+form input,form select{font-weight:400}
+form>div{justify-content:flex-end;margin-top:24px}
+@media(max-width:760px){
+nav span{display:none}nav b{margin-left:auto}
+main{padding:20px 0}h1{font-size:26px}main p,article i{display:none}
+.stats{gap:7px;margin:18px 0}article{padding:12px 7px;font-size:12px;justify-content:center;text-align:center}
+.filters{flex-wrap:wrap;padding:12px;gap:6px}.filters label:first-child{width:100%}
+.filters label{flex:1 1 auto;font-size:13px}
+td,th{padding:12px}.primary{padding:11px}
+}
